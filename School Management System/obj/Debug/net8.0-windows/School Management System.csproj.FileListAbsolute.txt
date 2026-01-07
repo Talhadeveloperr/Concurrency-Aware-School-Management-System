@@ -1,0 +1,87 @@
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\School Management System.exe
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\School Management System.deps.json
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\School Management System.runtimeconfig.json
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\School Management System.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\School Management System.pdb
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.AttendanceForm.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.ClassForm.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.FeeForm.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.Form1.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.MainForm.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.Properties.Resources.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.StudentForm.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.TeacherForm.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School Management System.csproj.GenerateResource.cache
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School Management System.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School Management System.AssemblyInfo.cs
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School Management System.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School Management System.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\refint\School Management System.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School Management System.pdb
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School Management System.genruntimeconfig.cache
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\ref\School Management System.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School Management System.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.Security.Permissions.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\System.Windows.Extensions.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School M.9425A2E0.Up2Date
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.ClassSubjects.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.TeacherCourses.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.Timetable.resources
+C:\Users\DELL\source\repos\School Management System\School Management System\obj\Debug\net8.0-windows\School_Management_System.StudentResults.resources

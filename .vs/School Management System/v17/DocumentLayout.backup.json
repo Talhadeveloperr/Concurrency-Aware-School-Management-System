@@ -1,0 +1,738 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\School Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\timetabledal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\timetabledal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\teacherdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\teacherdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\teachercoursesdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\teachercoursesdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\studentresultdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\studentresultdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\studentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\studentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\logindal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\logindal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\feedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\feedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\classsubjectsdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\classsubjectsdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\classdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\classdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\attendancedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\attendancedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\timetableclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\timetableclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\timetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\timetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\timetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\timetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\teachercourses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\teachercourses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\teachercourses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\teachercourses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\studentresults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\studentresults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\studentresults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\studentresults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\classinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\classinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\classsub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\classsub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\classsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\classsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\classsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\classsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\attendanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\attendanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\attendanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\attendanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\feeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\feeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\feeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\feeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\classform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\classform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\fee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\fee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|C:\\Users\\DELL\\source\\repos\\School Management System\\school management system\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\teachercourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\teachercourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\studentresultclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\studentresultclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\classform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\classform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|c:\\users\\dell\\source\\repos\\school management system\\school management system\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C867D-28EF-4C06-ACE6-8AE6AA2C8773}|School Management System\\School Management System.csproj|solutionrelative:school management system\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentResultDAL.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentResultDAL.cs",
+              "RelativeDocumentMoniker": "School Management System\\StudentResultDAL.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentResultDAL.cs",
+              "RelativeToolTip": "School Management System\\StudentResultDAL.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAowLIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T16:42:19.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TeacherCoursesDAL.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherCoursesDAL.cs",
+              "RelativeDocumentMoniker": "School Management System\\TeacherCoursesDAL.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherCoursesDAL.cs",
+              "RelativeToolTip": "School Management System\\TeacherCoursesDAL.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAgwGIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:52:27.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TeacherDAL.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherDAL.cs",
+              "RelativeDocumentMoniker": "School Management System\\TeacherDAL.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherDAL.cs",
+              "RelativeToolTip": "School Management System\\TeacherDAL.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAgwMYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:25:48.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TimetableDAL.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TimetableDAL.cs",
+              "RelativeDocumentMoniker": "School Management System\\TimetableDAL.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TimetableDAL.cs",
+              "RelativeToolTip": "School Management System\\TimetableDAL.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAowNUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:55:09.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentDAL.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentDAL.cs",
+              "RelativeDocumentMoniker": "School Management System\\StudentDAL.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentDAL.cs",
+              "RelativeToolTip": "School Management System\\StudentDAL.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAkwBIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:25:37.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginDAL.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\LoginDAL.cs",
+              "RelativeDocumentMoniker": "School Management System\\LoginDAL.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\LoginDAL.cs",
+              "RelativeToolTip": "School Management System\\LoginDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:26:24.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FeeDAL.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\FeeDAL.cs",
+              "RelativeDocumentMoniker": "School Management System\\FeeDAL.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\FeeDAL.cs",
+              "RelativeToolTip": "School Management System\\FeeDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:26:12.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClassSubjectsDAL.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassSubjectsDAL.cs",
+              "RelativeDocumentMoniker": "School Management System\\ClassSubjectsDAL.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassSubjectsDAL.cs",
+              "RelativeToolTip": "School Management System\\ClassSubjectsDAL.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAgwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:43:05.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClassDAL.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassDAL.cs",
+              "RelativeDocumentMoniker": "School Management System\\ClassDAL.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassDAL.cs",
+              "RelativeToolTip": "School Management System\\ClassDAL.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAYwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T17:44:50.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AttendanceDAL.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\AttendanceDAL.cs",
+              "RelativeDocumentMoniker": "School Management System\\AttendanceDAL.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\AttendanceDAL.cs",
+              "RelativeToolTip": "School Management System\\AttendanceDAL.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAowBQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:26:02.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentForm.cs",
+              "RelativeToolTip": "School Management System\\StudentForm.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAuwPQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:20:55.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentForm.cs [Design]",
+              "RelativeToolTip": "School Management System\\StudentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T02:45:56.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DBConnection.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\DBConnection.cs",
+              "RelativeDocumentMoniker": "School Management System\\DBConnection.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\DBConnection.cs",
+              "RelativeToolTip": "School Management System\\DBConnection.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwGsBAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:25:24.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Timetableclass.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Timetableclass.cs",
+              "RelativeDocumentMoniker": "School Management System\\Timetableclass.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Timetableclass.cs",
+              "RelativeToolTip": "School Management System\\Timetableclass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:54:55.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Timetable.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Timetable.cs",
+              "RelativeDocumentMoniker": "School Management System\\Timetable.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Timetable.cs",
+              "RelativeToolTip": "School Management System\\Timetable.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAAwCEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:09:01.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Timetable.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Timetable.cs",
+              "RelativeDocumentMoniker": "School Management System\\Timetable.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Timetable.cs [Design]",
+              "RelativeToolTip": "School Management System\\Timetable.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:08:58.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TeacherForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\TeacherForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherForm.cs",
+              "RelativeToolTip": "School Management System\\TeacherForm.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAmwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:21:20.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TeacherForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\TeacherForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherForm.cs [Design]",
+              "RelativeToolTip": "School Management System\\TeacherForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:21:19.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TeacherCourses.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherCourses.cs",
+              "RelativeDocumentMoniker": "School Management System\\TeacherCourses.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherCourses.cs",
+              "RelativeToolTip": "School Management System\\TeacherCourses.cs",
+              "ViewState": "AgIAADkBAAAAAAAAAAAgwCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:40:05.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TeacherCourses.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherCourses.cs",
+              "RelativeDocumentMoniker": "School Management System\\TeacherCourses.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherCourses.cs [Design]",
+              "RelativeToolTip": "School Management System\\TeacherCourses.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:39:45.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentResults.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentResults.cs",
+              "RelativeDocumentMoniker": "School Management System\\StudentResults.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentResults.cs",
+              "RelativeToolTip": "School Management System\\StudentResults.cs",
+              "ViewState": "AgIAAGoBAAAAAAAAAAAQwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:58:07.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StudentResults.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentResults.cs",
+              "RelativeDocumentMoniker": "School Management System\\StudentResults.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentResults.cs [Design]",
+              "RelativeToolTip": "School Management System\\StudentResults.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:22:58.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClassInfo.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassInfo.cs",
+              "RelativeDocumentMoniker": "School Management System\\ClassInfo.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassInfo.cs",
+              "RelativeToolTip": "School Management System\\ClassInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:24:46.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ClassSub.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassSub.cs",
+              "RelativeDocumentMoniker": "School Management System\\ClassSub.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassSub.cs",
+              "RelativeToolTip": "School Management System\\ClassSub.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:47:26.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ClassSubjects.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassSubjects.cs",
+              "RelativeDocumentMoniker": "School Management System\\ClassSubjects.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassSubjects.cs",
+              "RelativeToolTip": "School Management System\\ClassSubjects.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:08:51.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ClassSubjects.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassSubjects.cs",
+              "RelativeDocumentMoniker": "School Management System\\ClassSubjects.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassSubjects.cs [Design]",
+              "RelativeToolTip": "School Management System\\ClassSubjects.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:08:31.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Attendance.cs",
+              "RelativeDocumentMoniker": "School Management System\\Attendance.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Attendance.cs",
+              "RelativeToolTip": "School Management System\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:24:54.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AttendanceForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\AttendanceForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\AttendanceForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\AttendanceForm.cs",
+              "RelativeToolTip": "School Management System\\AttendanceForm.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAACMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:22:45.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AttendanceForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\AttendanceForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\AttendanceForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\AttendanceForm.cs [Design]",
+              "RelativeToolTip": "School Management System\\AttendanceForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:22:43.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FeeForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\FeeForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\FeeForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\FeeForm.cs",
+              "RelativeToolTip": "School Management System\\FeeForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:22:59.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FeeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\FeeForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\FeeForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\FeeForm.cs [Design]",
+              "RelativeToolTip": "School Management System\\FeeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:22:58.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ClassForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\ClassForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassForm.cs [Design]",
+              "RelativeToolTip": "School Management System\\ClassForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:22:21.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Form1.cs",
+              "RelativeDocumentMoniker": "School Management System\\Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Form1.cs [Design]",
+              "RelativeToolTip": "School Management System\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:16:25.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Student.cs",
+              "RelativeDocumentMoniker": "School Management System\\Student.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Student.cs",
+              "RelativeToolTip": "School Management System\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:24:10.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Fee.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Fee.cs",
+              "RelativeDocumentMoniker": "School Management System\\Fee.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Fee.cs",
+              "RelativeToolTip": "School Management System\\Fee.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T16:41:52.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Person.cs",
+              "RelativeDocumentMoniker": "School Management System\\Person.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Person.cs",
+              "RelativeToolTip": "School Management System\\Person.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:23:21.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\MainForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\MainForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\MainForm.cs [Design]",
+              "RelativeToolTip": "School Management System\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:19:19.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Form1.cs",
+              "RelativeDocumentMoniker": "School Management System\\Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Form1.cs",
+              "RelativeToolTip": "School Management System\\Form1.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAowBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:18:49.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TeacherCourse.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherCourse.cs",
+              "RelativeDocumentMoniker": "School Management System\\TeacherCourse.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\TeacherCourse.cs",
+              "RelativeToolTip": "School Management System\\TeacherCourse.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:53:12.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Teacher.cs",
+              "RelativeDocumentMoniker": "School Management System\\Teacher.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Teacher.cs",
+              "RelativeToolTip": "School Management System\\Teacher.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:24:23.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "StudentResultclass.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentResultclass.cs",
+              "RelativeDocumentMoniker": "School Management System\\StudentResultclass.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\StudentResultclass.cs",
+              "RelativeToolTip": "School Management System\\StudentResultclass.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA5wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T16:42:03.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Program.cs",
+              "RelativeDocumentMoniker": "School Management System\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Program.cs",
+              "RelativeToolTip": "School Management System\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T19:27:31.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Admin.cs",
+              "RelativeDocumentMoniker": "School Management System\\Admin.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\Admin.cs",
+              "RelativeToolTip": "School Management System\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:24:35.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ClassForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\ClassForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\ClassForm.cs",
+              "RelativeToolTip": "School Management System\\ClassForm.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAtwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:22:23.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\MainForm.cs",
+              "RelativeDocumentMoniker": "School Management System\\MainForm.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\School Management System\\School Management System\\MainForm.cs",
+              "RelativeToolTip": "School Management System\\MainForm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAApwBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:19:21.655Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
